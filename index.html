@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://kit.fontawesome.com/64c441d91c.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <div id="header">
+        <div class="container">
+
+            <nav>
+
+                <img src="logo.png" class="logo" alt="logo">
+
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+
+            </nav>
+
+            <div class="header-text">
+                <p>Frontend Web Developer</p>
+                <h1>Hi, I am <span>Bhagyashree</span><br>from Gulbarga</h1>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+
+    <div id="about">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="about-col-1">
+                    <img src="user1.png" alt="user image">
+                </div>
+
+                <div class="about-col-2">
+
+                    <h2 class="sub-title">About Me</h2>
+
+                    <p>
+                        I am an ECE student with a strong interest in technology and web development.
+                        Currently I am doing an offline internship at Inhawk.
+
+                        During the first month of my internship I learned the basics of marketing
+                        along with SQL and Excel.
+
+                        In the second month I started learning web development using
+                        HTML, CSS and JavaScript.
+
+                        This experience is helping me improve my technical skills
+                        and gain real world exposure to the IT industry.
+                    </p>
+
+                    <div class="tab-title">
+
+                        <p class="tab-links active-link" onclick="opentab('skills',event)">Skills</p>
+                        <p class="tab-links" onclick="opentab('projects',event)">Projects</p>
+                        <p class="tab-links" onclick="opentab('education',event)">Education</p>
+
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Frontend Developer</span><br>Designing websites</li>
+                            <li><span>Embedded System</span></li>
+                            <li><span>Cybersecurity</span></li>
+                            <li><span>Python</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="projects">
+                        <ul>
+                            <li><span>March - Current</span><br>Designing a website and student registration form</li>
+                            <li><span>Jun 2024 - Oct 2024</span><br>Facial recognition based security system in car</li>
+                            <li><span>Feb 2025 - Dec 2025</span><br>Reconfigurable metamaterial using MEMS</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2020</span><br>MBHG High School, Aland Gulbarga</li>
+                            <li><span>2022</span><br>Shaheen Independent PU College, Bidar</li>
+                            <li><span>2026</span><br>GECT Koppal, VTU University</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+
+    <div id="services">
+        <div class="container">
+
+            <h1 class="sub-title">My Services</h1>
+
+            <div class="services-list">
+
+                <div>
+                    <i class="fas fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>I created some websites and registration forms.</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div>
+                    <i class="fas fa-crop-alt"></i>
+                    <h2>Python</h2>
+                    <p>I have done some projects using Python in VS Code.</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div>
+                    <i class="fab fa-app-store"></i>
+                    <h2>Ansys HFSS</h2>
+                    <p>3D electromagnetic simulation software used for microwave antenna design.</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- PORTFOLIO -->
+
+    <div id="portfolio">
+        <div class="container">
+
+            <h1 class="sub-title">My Work</h1>
+
+            <div class="work-list">
+
+                <div class="work">
+                    <img src="work-1.png">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connects people around the world.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="work-2.png">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>The app allows users to listen to music online.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="work-3.png">
+                    <div class="layer">
+                        <h3>Online Shopping App</h3>
+                        <p>An application for online product shopping.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#" class="btn">See More</a>
+
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+
+    <div id="contact">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="contact-left">
+
+                    <h1 class="sub-title">Contact Me</h1>
+
+                    <p><i class="fas fa-paper-plane"></i> bhagyabiradar325@gmail.com</p>
+                    <p><i class="fas fa-phone-square-alt"></i> 9148624717</p>
+
+                    <div class="social-icons">
+
+                        <a href="https://www.instagram.com/bhagyabiradar329"><i class="fab fa-instagram"></i></a>
+
+                        <a href="https://www.linkedin.com/in/bhagyashree-biradar-b97745315"><i
+                                class="fab fa-linkedin"></i></a>
+
+                        <a href="https://twitter.com/Bhagyas69978740"><i class="fab fa-twitter-square"></i></a>
+
+                    </div>
+
+                    <a href="RESUME 1.pdf" download class="btn btn2">Download CV</a>
+
+                </div>
+
+                <div class="contact-right">
+
+                    <form action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="ac4cac1d-0388-45a1-af03-1b0366a5d6cd">
+                        <input type="text" name="name" required>
+                        <input type="email" name="email" required>
+                        <textarea name="message" required></textarea>
+                        <button type="submit"class="btn btn2">Submit</button>
+                    </form>
+                </div>
+                <script>
+                    const form = document.getElementById('form');
+                    const submitBtn = form.querySelector('button[type="submit"]');
+
+                    form.addEventListener('submit', async (e) => {
+                        e.preventDefault();
+
+                        const formData = new FormData(form);
+                        formData.append("access_key", "ac4cac1d-0388-45a1-af03-1b0366a5d6cd");
+
+                        const originalText = submitBtn.textContent;
+
+                        submitBtn.textContent = "Sending...";
+                        submitBtn.disabled = true;
+
+                        try {
+                            const response = await fetch("https://api.web3forms.com/submit", {
+                                method: "POST",
+                                body: formData
+                            });
+
+                            const data = await response.json();
+
+                            if (response.ok) {
+                                alert("Success! Your message has been sent.");
+                                form.reset();
+                            } else {
+                                alert("Error: " + data.message);
+                            }
+
+                        } catch (error) {
+                            alert("Something went wrong. Please try again.");
+                        } finally {
+                            submitBtn.textContent = originalText;
+                            submitBtn.disabled = false;
+                        }
+                    });
+                </script>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>Bhagyashree © biradar<i class="fas fa-heart"></i></p>
+        </div>
+
+    </div>
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname, event) {
+
+            for (let tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+
+            for (let tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+
+        }
+
+    </script>
+
+    <script>
+
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemenu.style.right = "-200px";
+        }
+
+    </script>
+
+</body>
+
+</html>
